@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.venv/
+venv/
+*.log
+*.err.log
+catboost_info/
+.ipynb_checkpoints/
+*.csv
+*.zip
